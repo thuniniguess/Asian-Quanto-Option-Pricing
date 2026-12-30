@@ -1,0 +1,11 @@
+{
+  "name": "quanto-option-app",
+  "private": true,
+  "workspaces": [
+    "quanto-app-ui"
+  ],
+  "scripts": {
+    "dev": "npm run dev --prefix quanto-app-ui",
+    "build": "npm --prefix quanto-app-ui install && npm --prefix quanto-app-ui run build && cp -r quanto-app-ui/dist ./dist"
+  }
+}
